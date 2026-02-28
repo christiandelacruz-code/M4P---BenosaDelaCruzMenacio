@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Background Music (different from inside_bootstrapped) -->
+    <audio autoplay loop>
+        <source src="BGM.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Header -->
+    <div class="row">
+        <div class="col pt-2">
+            <h1 class="ml-3">Wines For Sale</h1>
+            <hr>
+        </div>
+    </div>
+    <!-- Carousel -->
+<div class="container-fluid mt-3">
+    <div id="wineCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#wineCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#wineCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#wineCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active p-4" style="background:#fff3e0;">
+                <h4>La Vieille Ferme Rouge</h4>
+                <p>Producer: Famille Perrin | Vintage: 2017 | Price: PHP 470.00</p>
+                <p>A classic red wine with notes of cherry and spice. Best seller!</p>
+            </div>
+            <div class="carousel-item p-4" style="background:#f3f8ff;">
+                <h4>Fat Bastard Pinot Noir</h4>
+                <p>Producer: Thierry & Guy | Vintage: 2016 | Price: PHP 650.00</p>
+                <p>Smooth and silky with flavors of strawberry and raspberry.</p>
+            </div>
+            <div class="carousel-item p-4" style="background:#f0fff4;">
+                <h4>Laurus Viognier</h4>
+                <p>Producer: Gabriel Meffre | Vintage: 2017 | Price: PHP 750.00</p>
+                <p>Aromatic white wine with peach and apricot flavors.</p>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#wineCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#wineCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</div>
+
+    <!-- Footer -->
+    <div class="justify-content-center fixed-bottom">
+        <hr>
+        <div class="col pb-3 text-center">
+            @happywines
+        </div>
+    </div>
+
+</body>
+</html>
