@@ -1,28 +1,281 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wine Details</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<meta charset="UTF-8">
+<title>Wines For Sale</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+html, body {
+    height: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+    font-size: 15px;
+}
+
+/* HEADING */
+h2 {
+    font-weight: 700;
+}
+
+/* HORIZONTAL LINES */
+hr {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+/* CAROUSEL */
+        .carousel-wine1 {
+            background-color: #2d5cc2;
+            color: white;
+        }
+        .carousel-wine2 {
+            background-color: #4ab319;
+            color: white;
+        }
+        .carousel-wine3 {
+            background-color: #21c395;
+            color: white;
+        }
+        .carousel {
+            margin-bottom: 60px;
+        }
+
+/* SIDEBAR */
+.sidebar a {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+    text-decoration: none;
+    padding-left: 12px;
+}
+
+/* WINE CARD */
+.wine-card {
+    padding: 20px; 
+    border: 1px solid #ced4da;
+    background: #fff;
+    border-radius: 3px;
+}
+
+.wine-card img {
+    border: none; 
+    padding: 0;
+}
+
+.wine-card h5 {
+    font-weight: 600;
+    margin-bottom: 12px; 
+}
+
+.wine-card p {
+    font-size: 13px;
+    line-height: 2; 
+    color: #333;
+    margin-bottom: 5;
+}
+
+/* PURCHASE CARD */
+.purchase-card h5 {
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.purchase-card a {
+    text-decoration: none;
+}
+.badge {
+    font-size: 11px;
+    padding: 4px 6px
+}
+.purchase-card .form-select,
+.purchase-card .form-control {
+    width: 100px;   
+    height: 38px;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+.btn-primary {
+    height: 40px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* MESSAGE */
+.message-section {
+    margin-top: 15px;
+}
+.message-section label {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+textarea.form-control {
+    height: 50px;
+    resize: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    font-size: 14px;
+
+}
+.main-content {
+    margin-bottom: 100px;
+}
+.purchase-card .btn-primary {
+    margin-bottom: 5px;
+}
+</style>
 </head>
+
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Background Music (different from inside_bootstrapped) -->
-    <audio autoplay loop>
-        <source src="BGM.mp3" type="audio/mpeg">
-    </audio>
+<div class="container-fluid mt-4 px-5">
+    <div class="mx-auto" style="max-width: 1600px;">
 
-    <!-- Header -->
-    <div class="row">
-        <div class="col pt-2">
-            <h1 class="ml-3">Wines For Sale</h1>
-            <hr>
-        </div>
-    </div>
-    <!-- Carousel -->
+<!--  PAGE TITLE  -->
+<h2>Wines For Sale</h2>
+<hr>
+
+<div class="row g-7">
+
+<!--  WINE CAROUSEL  -->     
 <div class="container-fluid mt-3">
     <div id="wineCarousel" class="carousel slide" data-bs-ride="carousel">
+        
         <div class="carousel-indicators">
-            <button type="button" da
+            <button type="button" data-bs-target="#wineCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#wineCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#wineCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="p-5 carousel-wine1 text-center">
+                    <h4>La Vieille Ferme Rouge</h4>
+                    <p>Producer: Famille Perrin, Vintage: 2017, Price: PHP 470.00</p>
+                    <p>A classic red wine with notes of cherry and spice. One of best sellers!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="p-5 carousel-wine2 text-center">
+                    <h4>Fat Bastard Pinot Noir</h4>
+                    <p>Producer: Thierry & Guy, Vintage: 2016, Price: PHP 650.00</p>
+                    <p>Smooth and silky with flavors of strawberry and raspberry. One of best sellers!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="p-5 carousel-wine3 text-center">
+                    <h4>Laurus Viognier</h4>
+                    <p>Producer: Gabriel Meffre, Vintage: 2017, Price: PHP 750.00</p>
+                    <p>Aromatic white wine with peach and apricot flavors. One of best sellers!</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#wineCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#wineCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</div>
+
+<!--  SIDEBAR CATEGORIES  -->
+<div class="col-lg-2 col-md-3 sidebar">
+    <a href="#">French Wines</a>
+    <a href="#">Italian Wines</a>
+    <a href="#">Spanish Wines</a>
+</div>
+
+ <!--  WINE DESCRIPTION CARD  -->
+<div class="col-lg-5 col-md-4">
+    <div class="wine-card">
+        <div class="row align-items-start">
+            <div class="col-6">
+                <img src="La Vielle Ferme.jpg"
+                        class="img-fluid"
+                        alt="La Vieille Ferme">
+            </div>
+            <div class="col-6">
+                <h5>La Vieille Ferme</h5>
+                <p>
+                    Since 1970, La Vieille Ferme 
+                    has been producing authentic,
+                    honest and tasty wines 
+                    vintage after vintage. In some 
+                    of the world's best restaurants 
+                    and bars, La Vieille Ferme has 
+                    been acknowledged as one of 
+                    the best value for money
+                    wines in the world.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--  PURCHASE CARD -->
+<div class="col-lg-5 col-md-5">
+    <div class="purchase-card">
+        <h5>Purchase Details:</h5>
+
+        <p>
+            <strong>La Vieille Ferme Rouge</strong>
+            <span class="badge bg-success">Popular</span><br>
+            by: <a href="#">Famille Perrin</a>
+        </p>
+
+        <div class="row mb-5">
+            <div class="col">
+                <label class="form-label">Vintage</label><br>
+                <select class="form-select">
+                    <option selected>2016</option>
+                    <option>2017</option>
+                    <option>2018</option>
+                </select>
+            </div>
+
+            <div class="col">
+                <label class="form-label">Quantity</label><br>
+                <input type="number" class="form-control" min="0">
+            </div>
+        </div>
+
+<!--  ADD TO CART BUTTON  -->
+            <button class="btn btn-primary w-100">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<!--  MESSAGE SECTION  -->
+        <div class="row message-section">
+            <div class="col-md-2"></div>
+            <div class="col-md-10">
+                <label>Send a Message:</label>
+                <textarea class="form-control mb-2"></textarea>
+                <button class="btn btn-primary float-end">Submit</button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="text-black text-center py-3">
+            <hr>
+            @happywines
+        </footer>
+    </div>
+
+<!--  BS JS  -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!--  BACKGROUND MUSIC  -->
+<audio autoplay loop>
+    <source src="BG2.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
